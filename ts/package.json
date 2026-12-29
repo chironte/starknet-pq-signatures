@@ -1,0 +1,16 @@
+{
+  "name": "@chironte/starknet-pq-signatures",
+  "version": "0.1.0",
+  "description": "Falcon-512 post-quantum key derivation, NTT packing, and Starknet signature client matching ChirontePqAccount",
+  "type": "module",
+  "main": "./src/index.ts",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/post-quantum.test.ts"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.7.1",
+    "@noble/post-quantum": "^0.6.1",
+    "starknet": "^8.5.0"
+  }
+}

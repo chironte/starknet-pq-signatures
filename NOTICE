@@ -1,0 +1,13 @@
+Chironte Starknet Post-Quantum Signatures
+Copyright (c) 2026 Chironte
+SPDX-License-Identifier: MIT
+
+Third-Party Dependencies & Attributions:
+- OpenZeppelin Cairo PQ Verifiers (`pqbench_falcon_512`, `pqbench_interface`, rev `bece5c07eeea5784e570c01108ec000d2d04ae40`)
+  Copyright (c) 2026 OpenZeppelin — MIT License
+- OpenZeppelin Cairo Contracts (`openzeppelin_account`, `openzeppelin_introspection`, `openzeppelin_upgrades` v1.0.0)
+  Copyright (c) 2021-2025 Zeppelin Group Ltd — MIT License
+- Starknet Foundry (`snforge_std` v0.65.0)
+  Copyright (c) 2023 Software Mansion — MIT License
+- `@noble/post-quantum`, `@noble/hashes` (Paul Miller) — MIT License
+- `starknet` (starknet.js) — MIT License
